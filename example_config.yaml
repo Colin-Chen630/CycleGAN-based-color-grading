@@ -1,0 +1,47 @@
+run:
+  model_name: "cyclegan"
+  style_name: "lcls"
+  exp_name: "v2"
+  exp_root: "runs"
+
+dataset:
+  A_dir: "G:\\BaiduNetdiskDownload\\original_image\\original_image_resized"
+  B_dir: "G:\\BaiduNetdiskDownload\\lcls\\lcls_resized"
+  image_size: 286
+  crop_size: 256
+  val_ratio: 0.05
+  extensions: ["jpg", "jpeg", "png"]
+
+train:
+  epochs: 200
+  batch_size: 8
+  num_workers: 4
+  lr_G: 1e-4
+  g_every: 1
+  lr_D: 1e-5
+  d_every: 4
+  seed: 42
+  amp: true
+  grad_clip: 1.0
+
+log:
+  progress_every: 500
+  log_every: 250
+  sample_every: 2000
+  ckpt_every: 10000
+  val_every: 4000
+
+resume:
+  enabled: true
+  tag: "latest"
+  path: ""
+
+model:
+  lut_dim: 33
+  identity_init: true
+  max_delta: 0.075
+
+loss:
+  lambda_cyc: 20.0
+  lambda_id: 0.5
+  lambda_tv: 1.5e-3

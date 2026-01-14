@@ -1,0 +1,57 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# ===== Virtual env =====
+.venv/
+venv/
+env/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== Training outputs =====
+runs/
+checkpoints/
+samples/
+luts/
+tb/
+logs/
+
+# ===== Large / generated files =====
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.cube
+
+# ===== Datasets =====
+data/
+dataset/
+datasets/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# ===== Config snapshots =====
+config_snapshot.yaml
+config_latest.yaml
+config_*.yaml
+
+# ===== Temporary =====
+*.log
+*.tmp
+
+# ===== Others =====
+config.yaml
+tmp.py
